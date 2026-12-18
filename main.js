@@ -13,9 +13,8 @@ import {v2 as cloudinary} from "cloudinary"
 import bcrypt from "bcrypt"
 
 mongoose.set("sanitizeFilter",true)
-mongoose.connect("mongodb://127.0.0.1:27017/MusicalWorld")
+mongoose.connect("changethis")
 
-const PORT = 3000
 const filename = fileURLToPath(import.meta.url)
 const dir = path.dirname(filename)
 //cloudinary config
@@ -27,14 +26,15 @@ cloudinary.config({
 
 
 //cors
- app.use(cors({
+ 
+/*app.use(cors({
     origin:"http://localhost:5173",
     credentials:true,
     method:["POST","GET","OPTIONS","PUT","DELETE"],
     allowedHeaders:["Content-type","Autorization"],
 })) 
 //headers
-/* app.use((req, res, next)=>{
+ app.use((req, res, next)=>{
     res.setHeader("Access-Control-Allow-Origin","https://musicalworld-1.onrender.com");
     res.setHeader("Access-Control-Allow-Headers","Content-Type");
     res.setHeader("Access-Control-Allow-Methods","POST,GET");
@@ -70,7 +70,7 @@ app.post("/api/check",(req, res)=>{
         ++jwtsubarrindex
         const jtwcookie = cookiearr[jwtsubarr][jwtsubarrindex]
         try{
-            const user = (jwt.verify(jtwcookie,"iujisdnfiou89034uihwioefj8905hjf"))
+            const user = (jwt.verify(jtwcookie,"changethis"))
             res.status(200).send(user)
             return
         }
@@ -127,7 +127,7 @@ app.post("/api/Login",async(req, res)=>{
                         return res.status(401).send()
                     }
                     else if(passcomare === true){
-                        const accessToken = jwt.sign(user.username, "iujisdnfiou89034uihwioefj8905hjf")
+                        const accessToken = jwt.sign(user.username, "changethis")
                          res.cookie("jwt",accessToken,{
                             httpOnly : true,
                             sameSite : "None",
@@ -476,7 +476,7 @@ app.use((err, req, res, next)=>{
 }) 
 
 
-const hostCheck = app.listen(PORT,'127.0.0.1',()=>{
+const hostCheck = app.listen("change this",()=>{
 	const hostnum = hostCheck.address().address 
     const portnum = hostCheck.address().port
 	console.log(`Host is ${hostnum} and port is ${portnum}`)
