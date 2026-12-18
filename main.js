@@ -13,7 +13,7 @@ import {v2 as cloudinary} from "cloudinary"
 import bcrypt from "bcrypt"
 
 mongoose.set("sanitizeFilter",true)
-mongoose.connect("changethis")
+mongoose.connect(process.env.MONGO_URL)
 
 const filename = fileURLToPath(import.meta.url)
 const dir = path.dirname(filename)
@@ -70,7 +70,7 @@ app.post("/api/check",(req, res)=>{
         ++jwtsubarrindex
         const jtwcookie = cookiearr[jwtsubarr][jwtsubarrindex]
         try{
-            const user = (jwt.verify(jtwcookie,"changethis"))
+            const user = (jwt.verify(jtwcookie,process.env.ACCCESS_TOKEN_SECRET))
             res.status(200).send(user)
             return
         }
@@ -127,7 +127,7 @@ app.post("/api/Login",async(req, res)=>{
                         return res.status(401).send()
                     }
                     else if(passcomare === true){
-                        const accessToken = jwt.sign(user.username, "changethis")
+                        const accessToken = jwt.sign(user.username, process.env.ACCCESS_TOKEN_SECRET)
                          res.cookie("jwt",accessToken,{
                             httpOnly : true,
                             sameSite : "None",
@@ -476,7 +476,7 @@ app.use((err, req, res, next)=>{
 }) 
 
 
-const hostCheck = app.listen("change this",()=>{
+const hostCheck = app.listen(process.env.PORT,()=>{
 	const hostnum = hostCheck.address().address 
     const portnum = hostCheck.address().port
 	console.log(`Host is ${hostnum} and port is ${portnum}`)
