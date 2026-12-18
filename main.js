@@ -70,7 +70,7 @@ app.post("/api/check",(req, res)=>{
         ++jwtsubarrindex
         const jtwcookie = cookiearr[jwtsubarr][jwtsubarrindex]
         try{
-            const user = (jwt.verify(jtwcookie,process.env.ACCCESS_TOKEN_SECRET))
+            const user = (jwt.verify(jtwcookie,process.env.ACCESS_TOKEN_SECRET))
             res.status(200).send(user)
             return
         }
@@ -149,7 +149,7 @@ app.post("/api/changepass",async (req,res)=>{
         ++jwtsubarrindex
         const jtwcookie = cookiearr[jwtsubarr][jwtsubarrindex]
         try{
-            user = (jwt.verify(jtwcookie,process.env.ACCCESS_TOKEN_SECRET))
+            user = (jwt.verify(jtwcookie,process.env.ACCESS_TOKEN_SECRET))
             const saltrounds = 10
             const hash = bcrypt.hashSync(newPass, saltrounds)
             await changepass(user, hash)
