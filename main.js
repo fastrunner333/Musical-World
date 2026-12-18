@@ -85,34 +85,8 @@ app.post("/api/check",(req, res)=>{
 })
 
 
-//signin enabled temp
-app.post("/api/Signup", async(req,res)=>{
+//signin disabled
 
-    const body = req.body
-    if(body){
-        const username = body.username
-        const password = body.password
-        if(username && username!=null && username!=undefined && password && password!=null && password!=undefined){
-            const saltRounds = 10
-            const pass = body.password
-            try{
-                bcrypt.genSalt(saltRounds, function(err, salt){
-                    bcrypt.hash(pass, salt, async function(err, hash){
-                        await User.create({username:body.username, password:hash})
-                    })
-                })
-            }
-            catch(err){
-                console.log(err)
-            }
-            res.send("ok")
-        }
-        else{
-            res.json({msg:"username or password not recieved by server"})
-        }
-    }
-
-})
 
 //login
 app.post("/api/Login",async(req, res)=>{
