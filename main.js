@@ -101,7 +101,7 @@ app.post("/api/Login",async(req, res)=>{
                         return res.status(401).send()
                     }
                     else if(passcomare === true){
-                        const accessToken = jwt.sign(user.username, process.env.ACCCESS_TOKEN_SECRET)
+                        const accessToken = jwt.sign(user.username, process.env.ACCESS_TOKEN_SECRET)
                          res.cookie("jwt",accessToken,{
                             httpOnly : true,
                             sameSite : "None",
