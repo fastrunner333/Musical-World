@@ -217,6 +217,7 @@ app.post("/api/changepic",uploaduserpic.single("userpic"),async (req,res)=>{
             },(err, result)=> {
                 if(err){
                     console.log("upload stream error")
+                    console.log(err)
                     res.status(500).send()
                 }
                 res.status(200).send()
