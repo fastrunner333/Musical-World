@@ -32,6 +32,7 @@ A MERN website social media and music shareing website made to showcase skills
 6. Main feed can be filtered using filtes
 7. Functionality to update profile picture
 8. CSS don't use any liabraries and is completely handwritten
+9. Glass effects
 9. Functionality to change password
 
 ## Security Implementations
