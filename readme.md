@@ -17,7 +17,7 @@ normal text
 5. fff
 
 [text](#h1-heading)
-## h2 heading
+## h2-heading
 
 -item
 -itme
