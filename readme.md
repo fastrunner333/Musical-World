@@ -16,6 +16,6 @@ normal text
 4. dffvdfv
 5. fff
 
-[text](https://www.google.com)
+[text](#h1-heading)
 ## h2 heading
 >wenofnenfjnefnfsn note
