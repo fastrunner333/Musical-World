@@ -11,10 +11,10 @@ A MERN website social media and music shareing website made to showcase skills
 ## Table of contents
 <br>
 
-- [ Website Structure](#website-structure) 🌸
-- [Features](#features) 🌹
-- [Security Implementations](#security-implementations) 🏵️
-- [Liabraries used](#liabraries-used) 🌻
+- [ Website Structure](#website-structure) 
+- [Features](#features) 
+- [Security Implementations](#security-implementations) 
+- [Liabraries used](#liabraries-used) 
 <br><br>
 
 ## Website Structure
