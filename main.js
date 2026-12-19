@@ -25,25 +25,7 @@ cloudinary.config({
 })
 
 
-//cors
- 
-/*app.use(cors({
-    origin:"http://localhost:5173",
-    credentials:true,
-    method:["POST","GET","OPTIONS","PUT","DELETE"],
-    allowedHeaders:["Content-type","Autorization"],
-})) 
-//headers
- app.use((req, res, next)=>{
-    res.setHeader("Access-Control-Allow-Origin","https://musicalworld-1.onrender.com");
-    res.setHeader("Access-Control-Allow-Headers","Content-Type");
-    res.setHeader("Access-Control-Allow-Methods","POST,GET");
-    res.setHeader("Access-Control-Allow-Credentials","true")
-    if(req.method == "OPTIONS"){
-        return res.sendStatus(200)
-    }
-    next()
-}) */
+
 
 app.use(express.json({extended:true}))
 app.use(express.urlencoded())
