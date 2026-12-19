@@ -1,3 +1,4 @@
+<img src="header.png" alt="header image should be here" width="100%">
 # Musical World 🔸
 A MERN website social media and music shareing website made to showcase skills 
 <br><br>
