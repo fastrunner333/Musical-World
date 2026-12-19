@@ -25,7 +25,7 @@ A MERN website social media and music shareing website made to showcase skills
 ## Features and highlights
 
 1. Client and server side authentication
-2. Use of Optimistic ui for likes and dislikes feature
+2. Use of Optimistic UI for likes and dislikes feature
 3. Auto login
 4. Loading states
 5. Functionality can upload in text,audio,image or video formats
