@@ -17,7 +17,7 @@ normal text
 5. fff
 
 [text](#h1-heading)
-## h2-heading
+## h2 heading
 
 -item
 -itme
@@ -79,4 +79,4 @@ normal text
 4. dffvdfv
 5. fff
 
-[test](##h2-heading)
+[test](#h2-heading)
